@@ -1,0 +1,21 @@
+{
+  "articles": {
+    "2026/PAPERBOOK-AND-MARKDOWN": ["독서", "마크다운"],
+    "2026/TEAM-AND-LEADERSHIP": ["팀 문화"],
+    "2025/WRITING-AND-AI": ["글쓰기", "AI"]
+  },
+  "translations": {
+    "building-effective-agents": ["AI 에이전트"],
+    "managed-agents": ["AI 에이전트", "Claude"],
+    "managed-agents-overview": ["AI 에이전트", "Claude"],
+    "cilium-life-of-a-packet": ["Kubernetes", "Cilium"],
+    "cilium-routing": ["Kubernetes", "Cilium"],
+    "nftables-kube-proxy": ["Kubernetes", "kube-proxy"],
+    "effective-context-engineering-for-ai-agents": ["AI 에이전트"],
+    "effective-harnesses-for-long-running-agents": ["AI 에이전트", "하네스"],
+    "harness-design-long-running-apps": ["AI 에이전트", "하네스"],
+    "how-complex-systems-fail": ["시스템 설계"],
+    "rob-pikes-5-rules-of-programming": ["프로그래밍"],
+    "two-pizza-team": ["팀 문화"]
+  }
+}

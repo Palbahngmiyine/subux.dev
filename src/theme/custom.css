@@ -273,6 +273,98 @@ a.tab-link[aria-current='page']:hover {
   color: var(--color-text);
 }
 
+.tag-filters,
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.tag-filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: 1px solid var(--sx-color-border);
+  border-radius: 2rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.tag-filters button span {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.tag-filters button:hover {
+  background: var(--sx-color-surface-muted);
+}
+
+.tag-filters button[aria-pressed='true'] {
+  background: var(--color-text);
+  color: var(--sx-color-bg);
+}
+
+.tag-filters button[aria-pressed='true'] span {
+  color: var(--color-primary);
+}
+
+.articles li[hidden] {
+  display: none;
+}
+
+.articles li:where(:has(.post-tags)) {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr) auto;
+}
+
+.articles li a.article-link {
+  justify-self: start;
+  overflow-wrap: anywhere;
+}
+
+.article-header .post-tags {
+  margin-top: var(--space-1);
+}
+
+.post-tags a {
+  padding: 4px;
+  background: none;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.post-tags a:hover {
+  color: var(--color-text);
+  background: var(--sx-color-surface-muted);
+}
+
+@media (max-width: 800px) {
+  .tag-filters button {
+    padding-inline: 7px;
+    font-size: 0.8125rem;
+  }
+
+  .articles li:has(.post-tags) {
+    grid-template-columns: auto 1fr;
+    gap: 4px;
+  }
+
+  .articles li .post-tags {
+    justify-content: flex-end;
+    gap: 2px;
+  }
+
+  .articles li a.article-link {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
 a.series-nav-link {
   padding: 0;
   border-radius: 0;
